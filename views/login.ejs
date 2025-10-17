@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <div class="w-full h-screen bg-zinc-900 text-white flex flex-col justify-center items-center p-10">
+    
+    <!-- Heading stays on top -->
+    <h3 class="text-3xl mb-8">Login To Your Account</h3>
+    
+    <!-- Centered form -->
+    <form method="post" action="/login" class="flex flex-col gap-4 w-full max-w-sm">
+      <input
+        class="px-3 py-2 rounded-md bg-transparent border-2 border-zinc-800 focus:outline-none focus:border-blue-500"
+        type="email"
+        name="email"
+        placeholder="Email"
+        required
+      >
+      
+      <input
+        class="px-3 py-2 rounded-md bg-transparent border-2 border-zinc-800 focus:outline-none focus:border-blue-500"
+        type="password"
+        name="password"
+        placeholder="Password"
+        required
+      >
+      
+      <input
+        class="px-5 py-2 rounded-md bg-blue-500 hover:bg-blue-600 cursor-pointer transition"
+        type="submit"
+        value="Login"
+      >
+    </form>
+
+  </div>
+</body>
+</html>
